@@ -1,0 +1,11 @@
+app = "text-to-video"
+
+[build]
+  builder = "paketobuildpacks/builder:base"
+  buildpacks = ["gcr.io/paketo-buildpacks/python"]
+
+[env]
+  PORT = "8080"
+
+[processes]
+  app = "uvicorn main:app --host 0.0.0.0 --port 8080"

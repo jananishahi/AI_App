@@ -1,0 +1,12 @@
+{
+  "include": [
+    "main.py"
+  ],
+  "exclude": [
+    "venv",
+    "__pycache__",
+    "output"
+  ],
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "basic"
+}

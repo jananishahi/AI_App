@@ -1,0 +1,7 @@
+runtime: python311
+entrypoint: uvicorn main:app --host 0.0.0.0 --port $PORT
+
+env_variables:
+  STRIPE_SECRET_KEY: "sk_test_your_secret_key_here"
+  PAYPAL_CLIENT_ID: "AXOweshcZIPbPcnc5ClMziTSvGyMCY6iRjnL7R93poAM3_2sPBPyAZYUGhB2ZcSznxKkOASzQCbFLNzK"
+  PAYPAL_SECRET: "••••••••••••••••"
